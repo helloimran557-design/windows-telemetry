@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "timestamp":  "2026-12-28T18:05:55.3570912Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\SecurityHealth\\10.0.29700.1004-0\\SecurityHealthHost.exe",
+        "command_line":  "\\\\?\\C:\\Windows\\System32\\SecurityHealth\\10.0.29700.1004-0\\SecurityHealthHost.exe {08728914-3F57-4D52-9E31-49DAECA5A80A} -Embedding"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:50.9735900Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\identity_helper.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\identity_helper.exe\" --type=utility --utility-sub-type=winrt_app_id.mojom.WinrtAppIdService --lang=en-US --service-sandbox-type=windows_package_identity --skip-read-main-dll --metrics-shmem-handle=5520,i,6240876350900704993,6927694217051146008,524288 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=5028 /prefetch:14"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:50.8708998Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\identity_helper.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\identity_helper.exe\" --type=utility --utility-sub-type=winrt_app_id.mojom.WinrtAppIdService --lang=en-US --service-sandbox-type=windows_package_identity --skip-read-main-dll --metrics-shmem-handle=5520,i,6240876350900704993,6927694217051146008,524288 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=5028 /prefetch:14"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:50.6179786Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:35.2352731Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\WinSxS\\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10248_none_51ad9cac74a02bdd\\TiWorker.exe",
+        "command_line":  "C:\\WINDOWS\\winsxs\\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.26100.10248_none_51ad9cac74a02bdd\\TiWorker.exe -Embedding"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:34.8222314Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\servicing\\TrustedInstaller.exe",
+        "command_line":  "C:\\WINDOWS\\servicing\\TrustedInstaller.exe"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:34.1750507Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\wbem\\WMIADAP.exe",
+        "command_line":  "wmiadap.exe /F /T /R"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:26.6012082Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=chrome.mojom.UtilWin --lang=en-US --service-sandbox-type=none --message-loop-type-ui --ram-no-pressure-read-main-dll --metrics-shmem-handle=5520,i,14072211296303581285,11718684280486903965,524288 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=5524 /prefetch:14"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:24.0007049Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\LOCAL SERVICE",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p -s wscsvc"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:22.6061134Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\UUS\\amd64\\MoUsoCoreWorker.exe",
+        "command_line":  "\"C:\\WINDOWS\\uus\\AMD64\\MoUsoCoreWorker.exe\" useprivatenamespaces"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:22.0390368Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\system32\\svchost.exe -k whesvc -p -s whesvc"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:19.2757661Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p -s UsoSvc"
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:10.2995115Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:05:03.1733237Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  12,
+        "event_id":  12,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:59.5925901Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngentask.exe",
+        "command_line":  "\"C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\NGenTask.exe\" /RuntimeWide /Critical /StopEvent:536"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:59.3020116Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  22,
+        "event_id":  22,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:58.4952727Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\ngentask.exe",
+        "command_line":  "\"C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\NGenTask.exe\" /RuntimeWide /Critical /StopEvent:464"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:58.1447948Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2800,i,16185904044075928908,14365263087149378715,524288 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2812 /prefetch:13"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:57.7820502Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\elevation_service.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\159.0.4402.78\\elevation_service.exe\""
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:56.7337908Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1788,i,6081917051225470405,5736660006548640474,262144 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2216 /prefetch:2"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:56.6412254Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=1708,i,2574093624421469865,14442742190030103829,524288 --field-trial-handle=2228,i,4456946207956807540,3315548754312062247,262144 --variations-seed-version --pseudonymization-salt-handle=2224,i,14602654965477997089,11968012688935561826,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2272 /prefetch:11"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:55.9182348Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=crashpad-handler \"--user-data-dir=C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\Edge\\User Data\" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=476,65568 \"--database=C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\Edge\\User Data\\Crashpad\" \"--metrics-dir=C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\Edge\\User Data\" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=159.0.8154.113 \"--annotation=exe=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=159.0.4402.78 --initial-client-data=0x284,0x288,0x28c,0x280,0x294,0x7ffb40605a30,0x7ffb40605a40,0x7ffb40605a50"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:53.9374020Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:50.0208793Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  "10.0.2.15",
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  3,
+        "event_id":  3,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:42.4268392Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  "10.0.2.15",
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  3,
+        "event_id":  3,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:41.7000679Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  22,
+        "event_id":  22,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:41.4142916Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  "10.0.2.15",
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  3,
+        "event_id":  3,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:39.1290652Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  5,
+        "event_id":  5,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\26.218.1108.0006\\FileCoAuth.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:38.7538951Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:33.6747717Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\LOCAL SERVICE",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\system32\\svchost.exe -k LocalServiceAndNoImpersonationRedirectionGuard -p -s SSDPSRV"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:33.3441737Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:33.3285589Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:31.2802576Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\26.218.1108.0006\\FileCoAuth.exe",
+        "command_line":  "\"C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\26.218.1108.0006\\FileCoAuth.exe\" -Embedding"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.4020012Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.4015413Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.3939673Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.3885086Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.3720742Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.2574177Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1384217Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1382092Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1379983Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1372700Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1365974Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1363176Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1358410Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1339864Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1339034Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1338267Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1335873Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1329793Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1261584Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1256882Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1211679Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1206549Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1144013Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1135936Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1087503Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1083564Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1031673Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.1030477Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0985227Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0974695Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0936784Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0932558Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0864561Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0843017Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0820779Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0811659Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0790076Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0787329Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0734729Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:27.0694983Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:26.3568130Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:23.3221813Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "command_line":  "\"C:\\Users\\labadmin\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\" /background"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:18.1075262Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\svchost.exe",
+        "command_line":  "C:\\WINDOWS\\system32\\svchost.exe -k InvSvcGroup -p -s InventorySvc"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:18.0950715Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /c"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:16.5208307Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+        "command_line":  "\"C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe\" /svc"
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:15.0515088Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\LOCAL SERVICE",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\appidcertstorecheck.exe",
+        "command_line":  "\"C:\\WINDOWS\\system32\\appidcertstorecheck.exe\""
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:01.3384404Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\system32\\services.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:04:00.4581444Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\LOCAL SERVICE",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26110.10-0\\NisSrv.exe",
+        "command_line":  "\"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26110.10-0\\NisSrv.exe\""
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:58.9300745Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26110.10-0\\MpCmdRun.exe",
+        "command_line":  "\"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26110.10-0\\MpCmdRun.exe\" -RegisterWmiSchema -Root \"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26110.10-0\""
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:58.1569474Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:57.9259067Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:57.8233649Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  22,
+        "event_id":  22,
+        "process":  "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\159.0.4402.78\\msedgewebview2.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:54.6101834Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:52.4152975Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\System32\\VBoxTray.exe",
+        "command_line":  "\"C:\\Windows\\System32\\VBoxTray.exe\" "
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:49.3318670Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  22,
+        "event_id":  22,
+        "process":  "C:\\Windows\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:48.3182759Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  22,
+        "event_id":  22,
+        "process":  "C:\\Windows\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:47.1216349Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.9103765Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.7607371Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.6096687Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.5417150Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "DESKTOP-VIKU8LQ\\labadmin",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.5262646Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.4369235Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\SysWOW64\\regsvr32.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.4216849Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\SysWOW64\\regsvr32.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.2833040Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  1,
+        "event_id":  1,
+        "process":  "C:\\Windows\\SysWOW64\\regsvr32.exe",
+        "command_line":  "C:\\WINDOWS\\SysWOW64\\regsvr32.exe /s \"C:\\WINDOWS\\SysWOW64\\PrintConfig.dll\""
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.2060308Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  11,
+        "event_id":  11,
+        "process":  "C:\\WINDOWS\\System32\\spoolsv.exe",
+        "command_line":  null
+    },
+    {
+        "timestamp":  "2026-12-28T18:03:46.1819632Z",
+        "host":  "DESKTOP-VIKU8LQ",
+        "source_ip":  null,
+        "username":  "NT AUTHORITY\\SYSTEM",
+        "event_type":  13,
+        "event_id":  13,
+        "process":  "C:\\WINDOWS\\system32\\regsvr32.exe",
+        "command_line":  null
+    }
+]
