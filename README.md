@@ -64,4 +64,18 @@ This file contains the exported Windows telemetry records.
 
 8. Repository
 
-Windows Telemetry module for the SOC Project 2027.
+
+## 3. Windows Telemetry Collection
+
+- Sysmon collects Windows security events.
+- PowerShell script collects the latest 100 Sysmon events.
+- Events are converted into JSON format.
+- Output file: windows_telemetry.json
+
+## 4. Execution
+
+Run PowerShell as Administrator:
+
+Set-ExecutionPolicy -Scope Process Bypass -Force
+.\collect_windows_telemetry.ps1
+
